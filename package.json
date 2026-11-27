@@ -1,0 +1,9 @@
+{
+  "name": "loss-aware-views",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Graph core with loss-aware views: deterministic, dependency-free, every view carries a loss receipt",
+  "scripts": { "test": "node check.mjs" },
+  "engines": { "node": ">=22" }
+}
